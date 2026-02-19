@@ -40,7 +40,7 @@ export type Config = {
   closeBrowser: boolean;
   restrictedUrlPattern: string | null;
 };
-
+console.log()
 export class ConfigManager {
   public static config: Config = {
     cache: null,
